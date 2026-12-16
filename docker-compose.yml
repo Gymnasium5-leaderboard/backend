@@ -10,7 +10,7 @@ services:
     ports:
       - "8080:8080"
     environment:
-      AppStartupSettings__CorsAllowedOrigins__0: ${FRONTEND_URL:-https://frontend-gamma-two-6s3g2i6yuu.vercel.app/}
+      AppStartupSettings__CorsAllowedOrigins__0: ${FRONTEND_URL:-https://frontend-3j7rp4e0n-arsen-slutski.vercel.app/}
       ConnectionStrings__PostgresSQL: Server=postgres;Port=5432;Database=leaderboard;User Id=postgres;Password=${POSTGRES_PASSWORD}
       JwtSettings__SigningKey: ${JWT_SIGNING_KEY}
       RedisSettings__Host: redis
